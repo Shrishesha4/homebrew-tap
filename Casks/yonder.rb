@@ -1,6 +1,6 @@
 cask "yonder" do
-  version "0.2.0-alpha.2"
-  sha256 "0be79d169aac7866a81f1efdb16d274b06bb31a272f47323f71b32f1e9d1f211"
+  version "0.3.0-alpha.1"
+  sha256 "c8f3a63149db78acfea32c3a28f7a591cfd237266f5d7731ef6703f091ca7848"
 
   url "https://github.com/Shrishesha4/yonder/releases/download/v#{version}/yonder-#{version}-macos-arm64.zip"
   name "Yonder"
